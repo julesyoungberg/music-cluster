@@ -1,6 +1,6 @@
 # Daily project work
 
-budget_minutes: 45
+budget_minutes: 30
 
 Log of the scheduled "Daily Project Work: Music Cluster" runs. Newest last.
 
@@ -312,3 +312,15 @@ Log of the scheduled "Daily Project Work: Music Cluster" runs. Newest last.
   3. README led by the CLI with real names from Jules's library (needs the Mac).
 - Budget: last 3 runs used about 10, 10 and 15 of 60, all under half, so budget_minutes drops from 60 to 45.
 - Questions for Jules: rename the app, desktop shell and README prose to Cratewise? Still open: deleting the merged branches (script in project files).
+
+### 2026-11-30
+
+- Minutes: ~5 of 45 active. Subagents: 0.
+- State: main green on all five workflows (41e4214). No open issues or PRs. No TODOs in source; docs/cli.md covers every CLI command.
+- Nothing shipped: every open item needs the Mac or Jules.
+- Next (all need the Mac or Jules):
+  1. Try AST on Jules's own crates (Mac via Remote Control): the eval number is FMA only.
+  2. Try the AST desktop build on Jules's Mac (size, startup time, Settings switch, no temp folders left behind).
+  3. README led by the CLI with real names from Jules's library (needs the Mac).
+- Budget: last 3 runs used about 10 and 15 of 60, and 5 of 45, all under half, so budget_minutes drops from 45 to 30 (the minimum).
+- Questions for Jules: rename the app, desktop shell and README prose to Cratewise? Still open: deleting the merged branches (script in project files). Landing page values in `site/site.json` (site_url, contact and newsletter form actions) are still TODO placeholders.
